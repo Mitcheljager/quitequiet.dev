@@ -87,7 +87,7 @@ For my particular use case I wanted the clouds to be showing clearly defined pix
   <figcaption>The difference between pixelated and non pixelated clouds, the amount of pixelation can be controlled with a variable</figcaption>
 </figure>
 
-Pixelation is something I use throughout more graphs and I've opted to use a Subgraph to avoid repetion. This has a single variable "Pixel size", where a lower value means larger individual pixels.
+Pixelation is something I use throughout more graphs and I've opted to use a Subgraph to avoid repetition. This has a single variable "Pixel size", where a lower value means larger individual pixels.
 
 We grab a <code>Position</code> node set to "World". This is multiplied by the "Pixel size" value. From here we subtract the value with 0.5, centering the UV. This value is rounded and divided by the same "Pixel size" value, rounding each UV coordinate to the nearest pixel value. This subgraph is than used instead of any World Position node.
 
